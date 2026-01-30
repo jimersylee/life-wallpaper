@@ -1,0 +1,9 @@
+name = "year-progress-wallpaper"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[env.production]
+name = "year-progress-wallpaper-prod"
+
+[env.staging]
+name = "year-progress-wallpaper-staging"
